@@ -7,6 +7,9 @@ Unified research repository for CFD-based aerodynamic shape optimization of airc
 
 The two directions share geometry, CFD, optimization, and visualization infrastructure, but their main cases and scientific contributions should be treated independently. The combined workflow is a later integration of these components, not a replacement for either case.
 
+Please refer to my phd thesis for more detals.
+https://github.com/aoyang17/CFD-Design-Optimization/blob/main/docs/YANG%20Aobo_Endorsed%20PhD%20Final%20thesis.pdf
+
 ## Main research cases
 
 ### Multifidelity aerodynamic shape optimization
